@@ -44,6 +44,7 @@ test('real Chromium catches missing alternatives and labels with local fixtures'
     assert.ok(desktop.tree.headings.some(h=>h.name==='Fixture'&&h.level===1));
     assert.ok(desktop.tree.landmarks.some(l=>l.role==='main'));
     assert.ok(desktop.tree.unnamedControlCount>=2);
+    assert.ok(desktop.tree.unnamedControls.some(c=>c.location));
     assert.equal(desktop.keyboard.status,'sampled');
     assert.ok(desktop.keyboard.steps.some(s=>s.tag==='input'));
     assert.ok(desktop.keyboard.steps.some(s=>s.tag==='button'));
