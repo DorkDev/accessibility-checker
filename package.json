@@ -1,6 +1,6 @@
 {
   "name": "dorkdev-accessibility-checker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Local, evidence-based accessibility checks using axe-core and Chromium.",
   "type": "module",
   "license": "MIT",
